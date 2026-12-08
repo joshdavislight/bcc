@@ -9,7 +9,7 @@
       "8 steel I-beams",
       "theatre curtain"
     ],
-    "rate": "$30/hour",
+    "rate": "$35/hour",
     "image": "/images/facilities-rastelli.webp"
   },
   {
@@ -22,7 +22,7 @@
       "5 steel I-beams",
       "mirrored wall"
     ],
-    "rate": "$30/hour",
+    "rate": "$35/hour",
     "image": "/images/facilities-rastelli-aerial.webp"
   },
   {
@@ -36,7 +36,7 @@
       "mirrored wall",
       "theatre curtain"
     ],
-    "rate": "$45/hour",
+    "rate": "$50/hour",
     "image": "/images/facilities-rastelli.webp"
   },
   {
@@ -49,7 +49,7 @@
       "14 rig points",
       "mirrors"
     ],
-    "rate": "$25/hour",
+    "rate": "$30/hour",
     "image": "/images/facilities-trixie.webp"
   },
   {
@@ -62,7 +62,7 @@
       "stereo system",
       "great for small classes"
     ],
-    "rate": "$15/hour",
+    "rate": "$20/hour",
     "image": "/images/facilities-workshop.webp"
   }
 ]
