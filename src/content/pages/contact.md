@@ -1,9 +1,9 @@
 ---
 title: Contact
-description: Get in touch with the Boulder Circus Center. Phone, email, parking, and what to bring for your first class.
+description: Get in touch with the Boulder Circus Center. Address, directions, parking, phone, and email contacts.
 nav: true
 order: 50
-updated: "2026-10-26"
+updated: "2026-12-08"
 ---
 
 ## Visit us
@@ -20,18 +20,11 @@ Boulder, CO 80301
 
 ### Parking
 
-We have a large parking lot on the five-acre property. Additional street parking is available along 26th St.
-
-### What to bring
-
-- Comfortable clothes you can move in
-- A water bottle
-- For aerial classes: tight-fitting pants or leggings that cover the backs of the knees
-- A signed waiver before participating
+We have a large parking lot on the five-acre property. Additional parking is available in the field next to the parking lot.
 
 ## Contact someone specific
 
 - **General inquiries:** [bouldercircuscenter@gmail.com](mailto:bouldercircuscenter@gmail.com)
 - **Adult programming:** [classes@bouldercircuscenter.net](mailto:classes@bouldercircuscenter.net)
 - **Youth programming:** [youth@bouldercircuscenter.net](mailto:youth@bouldercircuscenter.net)
-- **Website/marketing:** [website@bouldercircuscenter.net](mailto:website@bouldercircuscenter.net)
+- **Emergency Building Issues:** [powersquality@gmail.com](mailto:powersquality@gmail.com)
