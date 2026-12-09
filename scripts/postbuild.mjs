@@ -117,6 +117,8 @@ for (const r of validRedirects) {
 }
 ok(`redirect stubs: ${written} written, ${skipped} skipped`);
 
+await import('./mirror-to-od.mjs');
+
 if (process.exitCode) {
   console.error('\nPost-build failed.');
   process.exit(process.exitCode);

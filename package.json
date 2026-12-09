@@ -12,6 +12,7 @@
     "astro": "astro",
     "check": "astro check && node scripts/validate-content.mjs && node scripts/check-copy.mjs",
     "check:copy": "node scripts/check-copy.mjs",
+    "mirror": "node scripts/mirror-to-od.mjs",
     "new:page": "node scripts/new-page.mjs"
   },
   "dependencies": {
