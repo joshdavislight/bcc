@@ -15,7 +15,7 @@ interface Props {
 const { title, description, canonical, ogImage, noindex, jsonLd } = Astro.props;
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') ?? 'https://bouldercircuscenter.net';
 const pageUrl = canonical ? (canonical.startsWith('http') ? canonical : `${siteUrl}${canonical}`) : Astro.url.toString();
-const fullTitle = title === 'Boulder Circus Center' ? title : `${title} · Boulder Circus Center`;
+const fullTitle = title.includes('Boulder Circus Center') ? title : `${title} · Boulder Circus Center`;
 ---
 
 <!doctype html>
