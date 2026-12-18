@@ -305,7 +305,7 @@
   font-size: var(--font-size-md);
 }
 
-.footer__social {
+.footer__connect {
   display: flex;
   gap: var(--space-md);
 }
